@@ -1,0 +1,14 @@
+C:\Users\USER\paradaya\TaskManager\bin\Debug\net10.0\TaskManager.exe
+C:\Users\USER\paradaya\TaskManager\bin\Debug\net10.0\TaskManager.deps.json
+C:\Users\USER\paradaya\TaskManager\bin\Debug\net10.0\TaskManager.runtimeconfig.json
+C:\Users\USER\paradaya\TaskManager\bin\Debug\net10.0\TaskManager.dll
+C:\Users\USER\paradaya\TaskManager\bin\Debug\net10.0\TaskManager.pdb
+C:\Users\USER\paradaya\TaskManager\obj\Debug\net10.0\TaskManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\paradaya\TaskManager\obj\Debug\net10.0\TaskManager.AssemblyInfoInputs.cache
+C:\Users\USER\paradaya\TaskManager\obj\Debug\net10.0\TaskManager.AssemblyInfo.cs
+C:\Users\USER\paradaya\TaskManager\obj\Debug\net10.0\TaskManager.csproj.CoreCompileInputs.cache
+C:\Users\USER\paradaya\TaskManager\obj\Debug\net10.0\TaskManager.dll
+C:\Users\USER\paradaya\TaskManager\obj\Debug\net10.0\refint\TaskManager.dll
+C:\Users\USER\paradaya\TaskManager\obj\Debug\net10.0\TaskManager.pdb
+C:\Users\USER\paradaya\TaskManager\obj\Debug\net10.0\TaskManager.genruntimeconfig.cache
+C:\Users\USER\paradaya\TaskManager\obj\Debug\net10.0\ref\TaskManager.dll
